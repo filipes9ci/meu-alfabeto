@@ -1,0 +1,33 @@
+{
+  "name": "mundo-magico-da-leitura",
+  "private": true,
+  "version": "2.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --experimental-strip-types --no-warnings --test tests/engine.test.ts tests/voz.test.ts",
+    "voz": "node --experimental-strip-types --no-warnings tools/coletar-falas.ts && python3 tools/gerar-voz.py",
+    "publicar": "npm run build && node tools/publicar.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/baloo-2": "^6.0.1",
+    "@fontsource-variable/nunito": "^6.0.1",
+    "@fontsource/abeezee": "^6.0.0",
+    "lucide-react": "^1.97.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

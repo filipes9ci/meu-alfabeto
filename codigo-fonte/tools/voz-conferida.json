@@ -1,0 +1,3350 @@
+{
+"abelha": [
+1.0,
+"\"abelha\"."
+],
+"abóbora": [
+1.0,
+"a bóbora."
+],
+"abacate": [
+1.0,
+"abacate."
+],
+"abacaxi": [
+1.0,
+"abacaxi."
+],
+"avião": [
+1.0,
+"\"avião\"."
+],
+"água": [
+1.0,
+"\"água\"."
+],
+"águia": [
+1.0,
+"\"águia\"."
+],
+"anel": [
+1.0,
+"anel."
+],
+"árvore": [
+1.0,
+"\"árvore\"."
+],
+"aranha": [
+1.0,
+"\"aranha\"."
+],
+"alface": [
+1.0,
+"\"Alface\"."
+],
+"azeitona": [
+1.0,
+"\"Azeitona\"."
+],
+"alho": [
+1.0,
+"alho."
+],
+"arroz": [
+1.0,
+"arroz."
+],
+"amendoim": [
+1.0,
+"amendoim."
+],
+"âncora": [
+0.825,
+"Angora."
+],
+"bala": [
+1.0,
+"bala."
+],
+"banana": [
+1.0,
+"\"banana\"."
+],
+"balão": [
+1.0,
+"\"balão\"."
+],
+"bola": [
+1.0,
+"bola."
+],
+"bolo": [
+1.0,
+"\"bolo\"."
+],
+"boca": [
+1.0,
+"boca."
+],
+"bota": [
+1.0,
+"bota!"
+],
+"boné": [
+1.0,
+"boné."
+],
+"boneca": [
+1.0,
+"\"boneca\"."
+],
+"barco": [
+1.0,
+"\"barco\"."
+],
+"batata": [
+1.0,
+"\"batata\"."
+],
+"baleia": [
+1.0,
+"\"baleia\"."
+],
+"bebê": [
+1.0,
+"bebe."
+],
+"bode": [
+1.0,
+"\"bode\"."
+],
+"boi": [
+1.0,
+"\"boi\"."
+],
+"borboleta": [
+0.932,
+"\"boboleta\"."
+],
+"balde": [
+1.0,
+"\"balde\"."
+],
+"batom": [
+1.0,
+"\"batom\"."
+],
+"bicicleta": [
+1.0,
+"bicicleta."
+],
+"biscoito": [
+1.0,
+"biscoito."
+],
+"búfalo": [
+0.825,
+"\"Bofalu\"."
+],
+"boia": [
+1.0,
+"\"boia\"."
+],
+"bússola": [
+0.9,
+"\"Busla\"."
+],
+"casa": [
+1.0,
+"casa."
+],
+"cama": [
+1.0,
+"cama."
+],
+"caneta": [
+1.0,
+"caneta."
+],
+"camelo": [
+1.0,
+"Camelo."
+],
+"cavalo": [
+1.0,
+"\"cavalo\"."
+],
+"café": [
+1.0,
+"café."
+],
+"cadeado": [
+1.0,
+"cadeado."
+],
+"cadeira": [
+1.0,
+"cadeira."
+],
+"camisa": [
+1.0,
+"\"camisa\"."
+],
+"caminhão": [
+1.0,
+"caminhão."
+],
+"carro": [
+1.0,
+"\"carro\"."
+],
+"carta": [
+1.0,
+"\"carta\"."
+],
+"caixa": [
+1.0,
+"\"caixa\"."
+],
+"caranguejo": [
+0.88,
+"carandejo."
+],
+"caracol": [
+1.0,
+"\"karakou\"."
+],
+"castelo": [
+1.0,
+"\"castelo\"."
+],
+"cachorro": [
+1.0,
+"cachorro."
+],
+"chave": [
+1.0,
+"\"chave\"."
+],
+"chapéu": [
+1.0,
+"Chapéu."
+],
+"chuva": [
+1.0,
+"chuva."
+],
+"chocolate": [
+1.0,
+"chocolate."
+],
+"coco": [
+1.0,
+"\"Coco\"."
+],
+"coelho": [
+1.0,
+"Coelho."
+],
+"cogumelo": [
+1.0,
+"\"cogumelo\"."
+],
+"copo": [
+1.0,
+"copo."
+],
+"coração": [
+1.0,
+"\"Coração\"."
+],
+"coroa": [
+1.0,
+"coroa."
+],
+"coruja": [
+1.0,
+"\"coruja\"."
+],
+"cobra": [
+1.0,
+"cobra."
+],
+"cebola": [
+1.0,
+"\"cebola\"."
+],
+"cenoura": [
+1.0,
+"senhora."
+],
+"cereja": [
+0.849,
+"seria \"eja\"."
+],
+"cervo": [
+1.0,
+"\"servo\"."
+],
+"camarão": [
+1.0,
+"camarão."
+],
+"canguru": [
+1.0,
+"Kanguru."
+],
+"cisne": [
+0.88,
+"\"sisi\"."
+],
+"canoa": [
+1.0,
+"\"kanoa\"."
+],
+"casaco": [
+1.0,
+"\"casaco\"."
+],
+"calça": [
+1.0,
+"\"calça\"."
+],
+"câmera": [
+1.0,
+"câmera."
+],
+"corneta": [
+1.0,
+"corneta."
+],
+"dado": [
+1.0,
+"dado."
+],
+"dedo": [
+1.0,
+"dedo."
+],
+"dente": [
+1.0,
+"\"dente\"."
+],
+"dinossauro": [
+1.0,
+"\"dinoçauro\"."
+],
+"dinheiro": [
+1.0,
+"dinheiro."
+],
+"dragão": [
+1.0,
+"dragão."
+],
+"elefante": [
+1.0,
+"elefante"
+],
+"estrela": [
+1.0,
+"estrela."
+],
+"escada": [
+1.0,
+"escada."
+],
+"escova": [
+1.0,
+"escova."
+],
+"espelho": [
+1.0,
+"\"Espelho\"."
+],
+"esquilo": [
+1.0,
+"esquilo."
+],
+"esponja": [
+1.0,
+"\"esponja\"."
+],
+"escola": [
+1.0,
+"escola."
+],
+"fada": [
+1.0,
+"fada."
+],
+"foca": [
+1.0,
+"foca."
+],
+"fogo": [
+1.0,
+"fogo."
+],
+"foguete": [
+1.0,
+"\"foguete\"."
+],
+"folha": [
+1.0,
+"folha."
+],
+"fita": [
+1.0,
+"\"fita\"."
+],
+"flor": [
+0.849,
+"\"for\"."
+],
+"feijão": [
+1.0,
+"Feijão."
+],
+"formiga": [
+1.0,
+"formiga."
+],
+"gato": [
+1.0,
+"gato."
+],
+"galo": [
+0.742,
+"gavo."
+],
+"galinha": [
+1.0,
+"galinha."
+],
+"girafa": [
+0.825,
+"de Rafa."
+],
+"gelo": [
+0.742,
+"Gilo."
+],
+"gorila": [
+0.914,
+"Gorilla."
+],
+"golfinho": [
+1.0,
+"\"golfinho\"."
+],
+"guitarra": [
+1.0,
+"guitarra."
+],
+"garfo": [
+1.0,
+"garfo."
+],
+"girassol": [
+1.0,
+"\"Gira-Sol\"."
+],
+"hipopótamo": [
+1.0,
+"hipopótamo."
+],
+"hotel": [
+0.88,
+"\"poteu\"."
+],
+"hambúrguer": [
+0.815,
+"\"tamburger\"."
+],
+"helicóptero": [
+1.0,
+"\"elicóptero\"."
+],
+"ilha": [
+1.0,
+"ilha."
+],
+"igreja": [
+1.0,
+"Igreja."
+],
+"ioiô": [
+0.66,
+"Ioioi."
+],
+"ímã": [
+1.0,
+"ima."
+],
+"jacaré": [
+1.0,
+"\"Jakaré\"."
+],
+"janela": [
+1.0,
+"\"Janela\"."
+],
+"javali": [
+1.0,
+"Javali."
+],
+"joaninha": [
+1.0,
+"\"Joaninha\"."
+],
+"jornal": [
+1.0,
+"\"Jornal\"."
+],
+"jogo": [
+1.0,
+"\"jogo\"."
+],
+"kiwi": [
+1.0,
+"\"kiui\"."
+],
+"karatê": [
+1.0,
+"\"caratê\"."
+],
+"kart": [
+0.88,
+"\"Carte\"."
+],
+"lua": [
+1.0,
+"\"lua\"."
+],
+"lobo": [
+0.742,
+"\"lovo\"."
+],
+"leite": [
+1.0,
+"\"leite\"."
+],
+"leão": [
+1.0,
+"\"Leão\"."
+],
+"livro": [
+1.0,
+"livro."
+],
+"limão": [
+1.0,
+"limão."
+],
+"lápis": [
+1.0,
+"\"lapis\"."
+],
+"lata": [
+1.0,
+"\"lata\"."
+],
+"laranja": [
+0.924,
+"\"plaranja\"."
+],
+"luva": [
+1.0,
+"luva."
+],
+"lâmpada": [
+1.0,
+"\"lâmpada\"."
+],
+"lupa": [
+1.0,
+"\"lupa\"."
+],
+"leque": [
+1.0,
+"\"leque\"."
+],
+"lhama": [
+1.0,
+"Lama."
+],
+"lula": [
+1.0,
+"Lula."
+],
+"mala": [
+1.0,
+"mala."
+],
+"macaco": [
+1.0,
+"\"makako\"."
+],
+"maçã": [
+1.0,
+"maçã."
+],
+"mapa": [
+1.0,
+"mapa."
+],
+"meia": [
+1.0,
+"meia."
+],
+"mel": [
+1.0,
+"mel."
+],
+"milho": [
+0.88,
+"Mílio."
+],
+"moto": [
+1.0,
+"\"Moto\"."
+],
+"morango": [
+1.0,
+"morango."
+],
+"melancia": [
+0.866,
+"menancia."
+],
+"melão": [
+1.0,
+"melão."
+],
+"mão": [
+1.0,
+"mão."
+],
+"minhoca": [
+1.0,
+"\"minhoca\"."
+],
+"moeda": [
+1.0,
+"\"moeda\"."
+],
+"montanha": [
+1.0,
+"\"montanha\"."
+],
+"mochila": [
+1.0,
+"Mochila."
+],
+"martelo": [
+1.0,
+"\"martelo\"."
+],
+"mosca": [
+1.0,
+"mosca."
+],
+"mosquito": [
+1.0,
+"\"mosquito\"."
+],
+"mago": [
+1.0,
+"mago."
+],
+"medalha": [
+1.0,
+"\"medalha\"."
+],
+"menino": [
+1.0,
+"menino."
+],
+"menina": [
+1.0,
+"menina."
+],
+"microfone": [
+0.88,
+"\"microphone\"."
+],
+"navio": [
+1.0,
+"\"navio\"."
+],
+"nuvem": [
+0.9,
+"não vem."
+],
+"ninho": [
+1.0,
+"\"ninho\"."
+],
+"nariz": [
+1.0,
+"nariz."
+],
+"ninja": [
+1.0,
+"ninja."
+],
+"noite": [
+1.0,
+"\"noite\"."
+],
+"ovo": [
+0.849,
+"\"povo\"."
+],
+"olho": [
+1.0,
+"\"olho\"."
+],
+"ovelha": [
+1.0,
+"ovelha."
+],
+"osso": [
+0.849,
+"\"posso\"."
+],
+"óculos": [
+0.914,
+"\"póculos\"."
+],
+"onça": [
+1.0,
+"\"onça\"."
+],
+"orelha": [
+0.825,
+"por elea."
+],
+"ônibus": [
+1.0,
+"\"ônibus\"."
+],
+"ouriço": [
+0.9,
+"\"por isso\"."
+],
+"pato": [
+1.0,
+"\"pato\"."
+],
+"pipa": [
+1.0,
+"pipa."
+],
+"pipoca": [
+1.0,
+"pipoca."
+],
+"pera": [
+0.88,
+"perra."
+],
+"pé": [
+0.66,
+"\"P\"."
+],
+"peixe": [
+1.0,
+"peixe."
+],
+"pão": [
+1.0,
+"\"pão\"."
+],
+"panela": [
+1.0,
+"panela."
+],
+"piano": [
+1.0,
+"\"piano\"."
+],
+"porco": [
+1.0,
+"porco."
+],
+"porta": [
+1.0,
+"\"Porta\"."
+],
+"prato": [
+1.0,
+"prato."
+],
+"praia": [
+1.0,
+"\"praia\"."
+],
+"pinguim": [
+0.914,
+"\"ping-wim\"."
+],
+"peru": [
+1.0,
+"\"peru\"."
+],
+"panda": [
+1.0,
+"\"panda\"."
+],
+"pavão": [
+1.0,
+"\"pavão\"."
+],
+"papagaio": [
+1.0,
+"\"papagaio\"."
+],
+"polvo": [
+0.88,
+"\"povo\"."
+],
+"pepino": [
+1.0,
+"Pepino."
+],
+"pilha": [
+1.0,
+"pilha."
+],
+"pimenta": [
+1.0,
+"\"pimenta\"."
+],
+"pincel": [
+1.0,
+"\"Pincel\"."
+],
+"presente": [
+1.0,
+"presente."
+],
+"pêssego": [
+1.0,
+"\"pessego\"."
+],
+"pássaro": [
+1.0,
+"pássaro."
+],
+"pintinho": [
+1.0,
+"\"pintinho\"."
+],
+"ponte": [
+1.0,
+"\"ponte\"."
+],
+"pena": [
+1.0,
+"pena."
+],
+"pirulito": [
+1.0,
+"\"Pirulito\"."
+],
+"pudim": [
+1.0,
+"\"pudim\"."
+],
+"pente": [
+1.0,
+"pente."
+],
+"queijo": [
+1.0,
+"queijo."
+],
+"quadro": [
+1.0,
+"\"quadro\"."
+],
+"quatro": [
+1.0,
+"\"quatro\"."
+],
+"rato": [
+1.0,
+"rato."
+],
+"rádio": [
+1.0,
+"rádio."
+],
+"roda": [
+1.0,
+"roda."
+],
+"robô": [
+0.742,
+"roubou."
+],
+"relógio": [
+0.924,
+"\"relojico\"."
+],
+"rosa": [
+1.0,
+"\"Rosa\"."
+],
+"raio": [
+1.0,
+"\"Raiu\"."
+],
+"raposa": [
+1.0,
+"\"raposa\"."
+],
+"rainha": [
+0.88,
+"\"ainha\"."
+],
+"rosquinha": [
+0.849,
+"\"cosquinha\"."
+],
+"sapo": [
+1.0,
+"\"sapo\"."
+],
+"sino": [
+1.0,
+"\"sino\"."
+],
+"sofá": [
+1.0,
+"\"sofa\"."
+],
+"sol": [
+1.0,
+"\"Sou\"."
+],
+"sorvete": [
+1.0,
+"sorvete."
+],
+"sapato": [
+1.0,
+"sapato."
+],
+"suco": [
+1.0,
+"\"suko\"."
+],
+"sabonete": [
+1.0,
+"\"sabonete\"."
+],
+"seta": [
+1.0,
+"seta."
+],
+"sereia": [
+0.9,
+"seria..."
+],
+"salada": [
+1.0,
+"salada."
+],
+"sanduíche": [
+1.0,
+"\"sanduíche\"."
+],
+"telefone": [
+1.0,
+"telefone."
+],
+"tigre": [
+0.792,
+"\"Tidri\"."
+],
+"tomate": [
+1.0,
+"\"tomate\"."
+],
+"tubarão": [
+1.0,
+"\"tubarão\"."
+],
+"tartaruga": [
+1.0,
+"Tartaruga."
+],
+"trem": [
+1.0,
+"\"trem\"."
+],
+"tênis": [
+1.0,
+"Tênis."
+],
+"tesoura": [
+1.0,
+"\"tesoura\"."
+],
+"taco": [
+1.0,
+"\"Taco\"."
+],
+"televisão": [
+1.0,
+"\"televisão\"."
+],
+"tambor": [
+1.0,
+"\"tambor\"."
+],
+"trator": [
+0.9,
+"Tator."
+],
+"tijolo": [
+1.0,
+"\"Tijolo\"."
+],
+"tulipa": [
+1.0,
+"\"tulipa\"."
+],
+"teia": [
+1.0,
+"\"teia\"."
+],
+"tomada": [
+1.0,
+"\"tomada\"."
+],
+"teclado": [
+1.0,
+"\"teclado\"."
+],
+"troféu": [
+0.72,
+"tufêu."
+],
+"uva": [
+0.849,
+"\"púva\"."
+],
+"urso": [
+1.0,
+"urso."
+],
+"unicórnio": [
+1.0,
+"\"unicórnio\"."
+],
+"vaca": [
+1.0,
+"vaca."
+],
+"vela": [
+1.0,
+"\"vela\"."
+],
+"violino": [
+1.0,
+"\"violino\"."
+],
+"vulcão": [
+1.0,
+"\"vulcão\"."
+],
+"vestido": [
+1.0,
+"vestido."
+],
+"vassoura": [
+1.0,
+"\"vasoura\"."
+],
+"vovó": [
+1.0,
+"vovó."
+],
+"vovô": [
+1.0,
+"vovô."
+],
+"waffle": [
+0.594,
+"o \"afô\"."
+],
+"wifi": [
+1.0,
+"\"Wi-Fi\"."
+],
+"Wanda": [
+0.9,
+"\"quanda\"."
+],
+"xícara": [
+1.0,
+"\"chícara\"."
+],
+"xadrez": [
+0.762,
+"\"Tchadris\"."
+],
+"xampu": [
+1.0,
+"\"Champu\"."
+],
+"yakisoba": [
+0.742,
+"\"Yakizuba\"."
+],
+"yoga": [
+1.0,
+"Ioga."
+],
+"Yasmin": [
+0.9,
+"\"Asmin\"."
+],
+"zebra": [
+1.0,
+"Zebra."
+],
+"zero": [
+1.0,
+"\"Zero\"."
+],
+"zangado": [
+1.0,
+"zangado."
+],
+"Olá! Eu sou a Luma, a raposinha exploradora.": [
+0.959,
+"Olá, eu sou a Muma, a raposinha exploradora."
+],
+"Toda letra guarda uma descoberta. Vamos descobrir juntas e juntos?": [
+1.0,
+"Toda letra guarda uma descoberta. Vamos descobrir juntas e juntos."
+],
+"Que bom ver você! Vamos para a aventura de hoje?": [
+1.0,
+"Que bom ver você! Vamos para a aventura de hoje!"
+],
+"Quer brincar um pouquinho para eu te conhecer melhor?": [
+1.0,
+"Quer brincar um pouquinho para eu te conhecer melhor?"
+],
+"Adorei brincar com você! Já sei por onde começar.": [
+1.0,
+"Adorei brincar com você. Já sei por onde começar."
+],
+"Bem-vinda e bem-vindo ao Reino dos Sons!": [
+0.958,
+"Bem-vinda e bem-vinda ao reino dos sons."
+],
+"Esta é a Ilha das Letras!": [
+1.0,
+"Esta é a ilha das letras."
+],
+"Esta é a Fábrica das Sílabas!": [
+1.0,
+"Esta é a fábrica das sílabas."
+],
+"Chegamos à Cidade das Palavras!": [
+1.0,
+"Chegamos à cidade das palavras."
+],
+"Esta é a Escola da Escrita!": [
+0.966,
+"Esta é a escola descrita."
+],
+"Esta é a Floresta das Frases!": [
+1.0,
+"Esta é a floresta das frases."
+],
+"Este é o Vale das Histórias!": [
+1.0,
+"Este é o Vale das Histórias."
+],
+"Esta é a Jornada do Pequeno Leitor!": [
+1.0,
+"Esta é a jornada do pequeno leitor."
+],
+"Esta porta ainda está fechada. Vamos terminar a fase anterior primeiro?": [
+1.0,
+"Esta porta ainda está fechada. Vamos terminar a fase anterior primeiro."
+],
+"Isso mesmo!": [
+1.0,
+"isso mesmo."
+],
+"Muito bem!": [
+1.0,
+"\"muito bem\"."
+],
+"Você conseguiu!": [
+1.0,
+"você conseguiu."
+],
+"Que maravilha!": [
+1.0,
+"\"Que maravilha!\""
+],
+"Uau! Você descobriu!": [
+1.0,
+"Uau, você descobriu."
+],
+"Arrasou!": [
+1.0,
+"arrasou."
+],
+"Quase! Vamos tentar de novo.": [
+1.0,
+"Quase, vamos tentar de novo."
+],
+"Olhe com calma. Você consegue!": [
+1.0,
+"Olhe com calma, você consegue."
+],
+"Errar faz parte. Tente outra vez!": [
+1.0,
+"Errar faz parte. Tente outra vez."
+],
+"Eu te ajudo. É esta aqui!": [
+1.0,
+"Eu te ajudo, é esta aqui."
+],
+"Eu te ajudo. Veja como fica!": [
+1.0,
+"Eu te ajudo. Veja como fica."
+],
+"Missão cumprida! Você ganhou estrelas!": [
+1.0,
+"Missão cumprida, você ganhou estrelas."
+],
+"Uma nova porta se abriu!": [
+1.0,
+"Uma nova porta se abriu."
+],
+"Foi divertido! Vamos brincar mais um pouquinho aqui?": [
+1.0,
+"Foi divertido! Vamos brincar mais um pouquinho aqui."
+],
+"Olha o que você encontrou para a sua coleção!": [
+1.0,
+"Olha o que você encontrou para a sua coleção."
+],
+"Você ganhou um troféu!": [
+0.866,
+"Você ganhou um Durfel."
+],
+"Que letra você quer conhecer hoje?": [
+0.949,
+"Que netra você quer conhecer hoje?"
+],
+"Esta é a letra": [
+0.849,
+"Esta é a lita."
+],
+"Ela faz o som": [
+1.0,
+"Ela faz o som."
+],
+"Ela é quietinha e não faz som sozinha.": [
+1.0,
+"Ela é quietinha e não faz som sozinha."
+],
+"Veja três palavras que começam com ela.": [
+1.0,
+"Veja três palavras que começam com ela."
+],
+"Agora é a sua vez! Repita comigo.": [
+1.0,
+"Agora é a sua vez, repita comigo."
+],
+"Sua vez!": [
+1.0,
+"\"sua vez\"."
+],
+"Agora, um desafio rapidinho!": [
+1.0,
+"Agora, um desafio rapidinho."
+],
+"Você ganhou uma nova amiga letra!": [
+0.911,
+"Você venhou uma nova amiga letra."
+],
+"Comece na bolinha verde e siga a seta.": [
+0.973,
+"Comece na bolinha verde e cigaceta."
+],
+"Volte para o caminho, pertinho da bolinha.": [
+1.0,
+"Volte para o caminho, pertinho da bolinha."
+],
+"Que letra linda!": [
+1.0,
+"Que letra linda!"
+],
+"Toque no tambor uma vez para cada pedacinho.": [
+1.0,
+"Toque no tambor uma vez para cada pedacinho."
+],
+"Escolha uma história.": [
+1.0,
+"Escolha uma história."
+],
+"Agora me conte o que aconteceu!": [
+1.0,
+"Agora me conte o que aconteceu."
+],
+"Você leu uma história inteira! Ganhou um certificado!": [
+0.88,
+"Você lê uma história inteira, bem ou um certificado?"
+],
+"Quem vai estar na sua história?": [
+1.0,
+"Quem vai estar na sua história?"
+],
+"Onde a história acontece?": [
+1.0,
+"Onde a história acontece?"
+],
+"O que acontece de repente?": [
+1.0,
+"O que acontece de repente?"
+],
+"E como termina?": [
+1.0,
+"e como termina."
+],
+"Que história incrível! Vamos ouvir?": [
+1.0,
+"Que história incrível vamos ouvir!"
+],
+"Escreva ou desenhe o que quiser. Depois, mostre para alguém especial.": [
+0.961,
+"Escreva o desenho que quiser. Depois, mostre para alguém especial."
+],
+"Olhe quantas descobertas você já fez!": [
+1.0,
+"Olhe quantas descobertas você já fez."
+],
+"Qual brincadeira você quer hoje?": [
+1.0,
+"Qual brincadeira você quer hoje?"
+],
+"Você completou todas as missões de hoje!": [
+1.0,
+"Você completou todas as missões de hoje."
+],
+"Já exploramos bastante hoje. Que tal descansar os olhos e brincar lá fora?": [
+1.0,
+"Já exploramos bastante hoje. Que tal descansar os olhos e brincar lá fora?"
+],
+"Bingo! Você marcou todas!": [
+1.0,
+"Bingo! Você marcou todas!"
+],
+"Olha como os sons se juntam:": [
+1.0,
+"Olha como os sons se juntam."
+],
+"Parabéns! Você completou a Jornada do Pequeno Leitor!": [
+1.0,
+"Parabéns, você completou a jornada do pequeno leitor."
+],
+"á": [
+0.66,
+"tá?"
+],
+"Abra bem a boca para fazer este som.": [
+1.0,
+"Abra bem a boca para fazer este som."
+],
+"bê": [
+1.0,
+"\"bi\"."
+],
+"Junte os lábios e solte de uma vez.": [
+1.0,
+"Junte os lábios e solte de uma vez."
+],
+"cê": [
+1.0,
+"\"si\"."
+],
+"O som sai lá do fundo da garganta.": [
+0.952,
+"o som sai lá do fundo da gardanta."
+],
+"dê": [
+1.0,
+"\"de\"."
+],
+"Encoste a língua atrás dos dentes e solte.": [
+1.0,
+"encoste a língua atrás dos dentes e solte."
+],
+"é": [
+0.66,
+"\"te\"."
+],
+"Abra um sorriso para fazer este som.": [
+1.0,
+"Abra um sorriso para fazer este som."
+],
+"éfe": [
+0.566,
+"fico."
+],
+"Encoste os dentes no lábio e sopre.": [
+0.955,
+"encoste os dentes no labre e sopre."
+],
+"gê": [
+1.0,
+"\"ji\"."
+],
+"O som sai da garganta, bem forte.": [
+1.0,
+"O som sai da garganta bem forte."
+],
+"agá": [
+0.849,
+"\"kaga\"."
+],
+"O agá é quietinho: no começo da palavra, ele não faz som.": [
+0.952,
+"O H é quietinho. No começo da palavra, ele não faz som."
+],
+"i": [
+1.0,
+"\"i\"."
+],
+"Estique bem os lábios, como num sorriso.": [
+1.0,
+"Estique bem os lábios, como num sorriso."
+],
+"jota": [
+0.396,
+"\"j\"."
+],
+"Faça um biquinho e deixe a garganta tremer.": [
+0.96,
+"Faça um biquinho e deixe a garganta tremir"
+],
+"cá": [
+1.0,
+"cá."
+],
+"Tem o mesmo som do cê de casa.": [
+0.921,
+"tem o mesmo som do C de casa."
+],
+"éle": [
+1.0,
+"\"Ele\"."
+],
+"Encoste a ponta da língua no céu da boca.": [
+1.0,
+"encoste a ponta da língua no céu da boca."
+],
+"eme": [
+0.66,
+"em Nito."
+],
+"Feche os lábios e faça o som pelo nariz.": [
+1.0,
+"Feche os lábios e faça o som pelo nariz."
+],
+"ene": [
+0.792,
+"\"en\""
+],
+"Língua atrás dos dentes e som pelo nariz.": [
+0.944,
+"Ningo atrás dos dentes e som pelo nariz."
+],
+"ó": [
+0.66,
+"pô."
+],
+"Faça a boca bem redondinha.": [
+1.0,
+"Faça a boca bem redondinha."
+],
+"pê": [
+1.0,
+"\"pi\"."
+],
+"Junte os lábios e solte o ar, sem voz.": [
+1.0,
+"Junte os lábios e solte o ar, sem voz."
+],
+"quê": [
+1.0,
+"que..."
+],
+"O quê anda sempre de mãos dadas com o u.": [
+0.973,
+"O que anda sempre de mãos dadas com o..."
+],
+"érre": [
+1.0,
+"\"erre\"."
+],
+"O som arranha de leve a garganta.": [
+1.0,
+"o som arranha de leve a garganta"
+],
+"ésse": [
+1.0,
+"esse."
+],
+"Junte os dentes e sopre, como uma cobrinha.": [
+0.975,
+"Junte os dentes e sope, como uma cobrinha."
+],
+"tê": [
+1.0,
+"\"ti\"."
+],
+"Língua atrás dos dentes e solte o ar.": [
+0.938,
+"Ningo atrás dos dentes e solte o ar."
+],
+"u": [
+0.66,
+"\"pô\"."
+],
+"Faça um biquinho bem pequeno.": [
+0.943,
+"Faça um bichinho bem pequeno."
+],
+"vê": [
+1.0,
+"vi."
+],
+"Dentes no lábio e garganta tremendo.": [
+1.0,
+"Dentes no lábio e garganta tremendo."
+],
+"dáblio": [
+0.66,
+"\"dávrio\"."
+],
+"Aparece em nomes e em palavras de outros países.": [
+0.977,
+"Aparece em nomes em palavras de outros países."
+],
+"xis": [
+0.66,
+"\"Tis\"."
+],
+"Faça biquinho e sopre, pedindo silêncio.": [
+0.974,
+"Faça biquinho e sope, pedindo silêncio."
+],
+"ípsilon": [
+0.495,
+"\"Itsun\"."
+],
+"Tem som de i. Aparece em nomes.": [
+0.968,
+"Tem som de \"aparece em nomes\"."
+],
+"zê": [
+1.0,
+"zi."
+],
+"Som de abelhinha: dentes juntos e garganta tremendo.": [
+1.0,
+"Som de abelinha, dentes juntos e garganta tremendo."
+],
+"Abra bem os ouvidos! Eu falo e você encontra a figura.": [
+1.0,
+"\"Abra bem os ouvidos, eu falo e você encontra a figura.\""
+],
+"Rimar é terminar com o mesmo som. Gato rima com pato!": [
+0.978,
+"e mar é terminar com o mesmo som, gato rima com pato."
+],
+"Toda palavra começa com um som. Vamos descobrir qual?": [
+1.0,
+"Toda palavra começa com um som. Vamos descobrir qual"
+],
+"Vamos bater uma palma para cada pedacinho da palavra!": [
+1.0,
+"Vamos bater uma palma para cada pedacinho da palavra."
+],
+"Agora preste atenção no finalzinho da palavra.": [
+1.0,
+"Agora preste atenção no finalzinho da palavra."
+],
+"Eu falo os pedacinhos e você descobre a palavra!": [
+1.0,
+"Eu falo os pedacinhos e você descobre a palavra."
+],
+"Vamos conhecer letras novas!": [
+1.0,
+"Vamos conhecer letras novas."
+],
+"A, é, i, ó, u. Essas são as vogais!": [
+0.849,
+"Ah, e por que essas são as vogais?"
+],
+"Toda letra tem uma versão grande e uma pequena.": [
+1.0,
+"Toda letra tem uma versão grande e uma pequena."
+],
+"Quando duas letras se juntam, nasce uma sílaba!": [
+1.0,
+"Quando duas letras se juntam, nasce uma sílaba."
+],
+"Vamos ligar as máquinas e formar mais sílabas!": [
+1.0,
+"Vamos ligar as máquinas e formar mais sílabas."
+],
+"Em que, qui, gue e gui, o u fica quietinho.": [
+0.775,
+"Ente, qui, digui ou fica quietinho."
+],
+"O cê e o gê mudam de som perto do e e do i.": [
+0.813,
+"O seu gemodão de som perto do Iduí."
+],
+"Às vezes, duas letras se juntam para fazer um som só.": [
+1.0,
+"Às vezes, duas letras se juntam para fazer um som só."
+],
+"O érre e o ésse mudam de som no meio da palavra. Compare carro e pera, osso e casa.": [
+0.938,
+"O R e o S mudam de somo meio da palavra, compare carro e pera, ouço e casa."
+],
+"Alguns sons saem pelo nariz, como em pão e maçã.": [
+0.95,
+"alguns som os saem pelo nariz, como em pão e maçã."
+],
+"Algumas sílabas ganham uma letrinha no final.": [
+1.0,
+"Algumas sílabas ganham uma letrinha no final."
+],
+"Agora duas consoantes andam grudadinhas.": [
+0.975,
+"Agora, duas consontes andam grudadinhas."
+],
+"Agora você vai ler palavras de verdade!": [
+1.0,
+"Agora você vai ler palavras de verdade."
+],
+"Siga o caminho com o dedo, começando na bolinha verde.": [
+1.0,
+"Siga o caminho com o dedo, começando na bolinha verde."
+],
+"Quando as palavras dão as mãos, nasce uma frase!": [
+1.0,
+"Quando as palavras dão as mãos, nasce uma frase."
+],
+"As palavras se misturaram! Vamos arrumar a frase?": [
+0.977,
+"As palavras se misturaram, vamos arrumar a fase."
+],
+"O ponto de interrogação pergunta. O de exclamação se admira. O ponto final termina a frase.": [
+0.976,
+"O ponto de interrogação pergunta. O de esclamação se admira. O ponto final termina a frase."
+],
+"Leia com calma e responda à pergunta.": [
+0.974,
+"\"Pleia com calma e responda a pergunta.\""
+],
+"Agora as frases ficaram maiores. Você consegue!": [
+0.938,
+"Agora as prazes ficaram maiores. Você consegue."
+],
+"Vamos abrir um livro juntos?": [
+1.0,
+"Vamos abrir um livro juntos."
+],
+"Vamos lembrar das letras que já são suas amigas!": [
+1.0,
+"Vamos lembrar das letras que já são suas amigas."
+],
+"Vamos lembrar das sílabas!": [
+1.0,
+"Vamos lembrar das sílabas."
+],
+"Vamos lembrar das palavras!": [
+1.0,
+"Vamos lembrar das palavras."
+],
+"Agora vale tudo! Mostre o que você sabe.": [
+1.0,
+"Agora vale tudo, mostre o que você sabe."
+],
+"Você escolhe as peças e a história acontece!": [
+1.0,
+"Você escolhe as peças e a história acontece."
+],
+"Você conseguiu! Que orgulho!": [
+1.0,
+"Você conseguiu, que orgulho!"
+],
+"Eu li.": [
+1.0,
+"eu li."
+],
+"O gato.": [
+1.0,
+"\"O Gato\"."
+],
+"A lua.": [
+0.849,
+"Lua."
+],
+"Eu amo.": [
+1.0,
+"eu amo."
+],
+"Encontre a figura.": [
+0.924,
+"Encontra a figura."
+],
+"O que rima com": [
+0.943,
+"Pó que rimacom."
+],
+"O que começa com o mesmo som de": [
+1.0,
+"O que começa com o mesmo som de"
+],
+"Quantas palmas tem a palavra": [
+0.927,
+"Quantas pômas têm a palavra?"
+],
+"O que termina com o mesmo som de": [
+1.0,
+"o que termina com o mesmo som de"
+],
+"Junte os pedacinhos. Que palavra é?": [
+1.0,
+"Junte os pedacinhos, que palavra é?"
+],
+"Toque na letra": [
+0.754,
+"Tóquina Nect"
+],
+"Que letra faz este som?": [
+1.0,
+"que letra faz este som."
+],
+"Qual figura começa com a letra": [
+1.0,
+"Qual figura começa com a letra?"
+],
+"Encontre todas as letras": [
+1.0,
+"Encontre todas as letras."
+],
+"Encontre a letra e a figura que começa com ela.": [
+1.0,
+"Encontre a letra e a figura que começa com ela."
+],
+"Qual destas letras é uma vogal?": [
+0.95,
+"Qual destas letras é uma voguel?"
+],
+"Bingo! Marque as letras que eu falar.": [
+0.971,
+"\"Bingo! Marque as letras que o falar!\""
+],
+"Encontre a letra grande e a letra pequena.": [
+1.0,
+"Encontre a letra grande e a letra pequena."
+],
+"Qual é a versão pequena da letra": [
+1.0,
+"Qual é a versão pequena da letra?"
+],
+"Toque na sílaba": [
+1.0,
+"Tóquina Silaba."
+],
+"Monte a sílaba": [
+0.838,
+"Montre o Silabar."
+],
+"Encontre as sílabas iguais.": [
+1.0,
+"Encontre as sílabas iguais."
+],
+"Com qual sílaba começa a palavra": [
+1.0,
+"com qual sílaba começa a palavra."
+],
+"Leia a palavra e toque na figura.": [
+1.0,
+"Leia a palavra e toque na figura."
+],
+"Qual destas palavras é": [
+1.0,
+"Qual destas palavras é?"
+],
+"Monte a palavra": [
+0.914,
+"Monde a palavra."
+],
+"Coloque as letras em ordem.": [
+0.896,
+"como que as letras em ordem."
+],
+"Qual pedacinho está faltando?": [
+1.0,
+"Qual pedacinho está faltando?"
+],
+"Qual é a primeira letra da palavra": [
+1.0,
+"Qual é a primeira letra da palavra?"
+],
+"Encontre a palavra e a figura dela.": [
+1.0,
+"Encontre a palavra e a figura dela."
+],
+"Qual é a última letra da palavra": [
+1.0,
+"Qual é a última letra da palavra?"
+],
+"Siga o caminho com o dedo.": [
+1.0,
+"Siga o caminho com o dedo."
+],
+"Vamos escrever a letra": [
+1.0,
+"Vamos escrever a letra."
+],
+"Vamos escrever": [
+1.0,
+"vamos escrever."
+],
+"Leia a frase e toque na cena certa.": [
+0.95,
+"Leia frase toque na cena certa."
+],
+"Leia a frase.": [
+0.938,
+"Leia frase."
+],
+"Coloque as palavras em ordem.": [
+0.924,
+"\"Conoc as palavras em ordem\"."
+],
+"Escute a frase. Qual sinal combina?": [
+0.973,
+"Escute a frase \"Qual o sinal combina?\""
+],
+"O pato nada.": [
+1.0,
+"O pato nada."
+],
+"Quem nada?": [
+1.0,
+"\"quem nada\"."
+],
+"A vaca come.": [
+0.88,
+"A vaca Cone"
+],
+"Quem come?": [
+1.0,
+"quem come."
+],
+"O macaco pula.": [
+1.0,
+"uma cacupula."
+],
+"Quem pula?": [
+1.0,
+"\"Quem Pula\"."
+],
+"O sapo pula na lama.": [
+1.0,
+"o sapo pula na lama."
+],
+"Quem pula na lama?": [
+1.0,
+"quem pula na lama"
+],
+"A boneca é da menina.": [
+1.0,
+"A boneca é da menina."
+],
+"De quem é a boneca?": [
+1.0,
+"De quem é a boneca?"
+],
+"O boi bebe.": [
+1.0,
+"O boi bebe."
+],
+"Quem bebe?": [
+1.0,
+"quem bebe."
+],
+"Vovó toma café.": [
+0.778,
+"Vou votar tomar café."
+],
+"O que a vovó toma?": [
+1.0,
+"O que a vovó toma?"
+],
+"O bebê toma leite.": [
+1.0,
+"O bebê toma leite."
+],
+"O que o bebê toma?": [
+1.0,
+"O que o bebê toma?"
+],
+"A fada voa.": [
+1.0,
+"Afada voa."
+],
+"Quem voa?": [
+1.0,
+"quem voa."
+],
+"O menino come batata.": [
+1.0,
+"O menino come batata."
+],
+"O que o menino come?": [
+1.0,
+"O que o menino come?"
+],
+"Papai lava o copo.": [
+0.956,
+"Papai lava o corpo."
+],
+"O que o papai lava?": [
+1.0,
+"O que o papai lava?"
+],
+"A foca viu a bola.": [
+1.0,
+"A foca viu a bola."
+],
+"O que a foca viu?": [
+1.0,
+"O que a foca viu?"
+],
+"O gato viu o rato.": [
+1.0,
+"O gato viu o rato."
+],
+"Quem o gato viu?": [
+0.9,
+"\"Tem o gato viu"
+],
+"O galo subiu na janela.": [
+1.0,
+"O galo subiu na janela."
+],
+"Onde o galo subiu?": [
+1.0,
+"Onde o galo subiu?"
+],
+"O mago viu o fogo.": [
+1.0,
+"O Mago viu o fogo."
+],
+"O que o mago viu?": [
+1.0,
+"O que o Mago viu?"
+],
+"O menino joga bola.": [
+1.0,
+"O menino joga bola."
+],
+"O que o menino joga?": [
+1.0,
+"O que o menino joga?"
+],
+"A menina comeu abacaxi.": [
+1.0,
+"A menina comeu a bakashi."
+],
+"O que a menina comeu?": [
+1.0,
+"O que a menina comeu?"
+],
+"O foguete subiu até a lua.": [
+0.938,
+"O foguete subiu até a nua."
+],
+"Até onde o foguete subiu?": [
+1.0,
+"até onde o foguete subiu."
+],
+"O peixe nadou no lago.": [
+0.924,
+"O peixe na Dó-Nulá"
+],
+"Quem nadou no lago?": [
+0.838,
+"Quem na Domo Laco?"
+],
+"Vovó pegou o leque.": [
+1.0,
+"vovô pegou o leque"
+],
+"O que a vovó pegou?": [
+1.0,
+"O que a vovó pegou"
+],
+"O rato pegou o queijo.": [
+1.0,
+"O rato pegou o queijo."
+],
+"O que o rato pegou?": [
+1.0,
+"O que o rato pegou?"
+],
+"O cavalo pulou a caixa.": [
+1.0,
+"O cavalo pulou a caixa."
+],
+"O que o cavalo pulou?": [
+1.0,
+"O que o cavalo pulou?"
+],
+"A girafa comeu a folha.": [
+1.0,
+"agirafa comeu a folha."
+],
+"O que a girafa comeu?": [
+1.0,
+"O que a girafa comeu?"
+],
+"A galinha saiu do ninho.": [
+0.96,
+"A galinha saiu do NIN."
+],
+"De onde a galinha saiu?": [
+1.0,
+"de onde a galinha saiu."
+],
+"A coruja mora na casa velha.": [
+1.0,
+"A coruja mora na casa velha."
+],
+"Quem mora na casa velha?": [
+1.0,
+"Quem mora na Casa Velha?"
+],
+"O coelho achou a cenoura.": [
+1.0,
+"O coelho achou a cenoura."
+],
+"O que o coelho achou?": [
+1.0,
+"O que o Coelho achou"
+],
+"O cachorro roeu o osso.": [
+1.0,
+"O cachorro roeu o osso."
+],
+"O que o cachorro roeu?": [
+0.858,
+"O que o cachorro rolou?"
+],
+"A raposa achou a chave.": [
+1.0,
+"A raposa achou a chave."
+],
+"O que a raposa achou?": [
+1.0,
+"O que a Raposa achou?"
+],
+"O jacaré fechou a boca.": [
+1.0,
+"O Jacaré fechou a boca."
+],
+"Quem fechou a boca?": [
+1.0,
+"Quem fechou a boca?"
+],
+"A chuva molhou a rosa.": [
+0.956,
+"A chuva moldou a rosa."
+],
+"O que a chuva molhou?": [
+1.0,
+"O que a chuva molhou?"
+],
+"O carro parou na rua.": [
+1.0,
+"O carro parou na rua."
+],
+"O que parou na rua?": [
+1.0,
+"O que parou na rua?"
+],
+"A abelha pousou na rosa.": [
+0.928,
+"A abelha pusou na rosa."
+],
+"Onde a abelha pousou?": [
+0.953,
+"onde a bela posou?"
+],
+"A ovelha bebe água.": [
+0.849,
+"ao ver a bebe água."
+],
+"O que a ovelha bebe?": [
+0.838,
+"O que é o Velha Bebe?"
+],
+"A minhoca mora no buraco.": [
+1.0,
+"A Minhoca Mora no Buraco"
+],
+"Quem mora no buraco?": [
+1.0,
+"Quem mora no buraco?"
+],
+"O leão dormiu no sol.": [
+1.0,
+"O leão dormiu no sol."
+],
+"Quem dormiu no sol?": [
+1.0,
+"Quem dormiu no sol?"
+],
+"O elefante tomou banho de chuva.": [
+1.0,
+"o elefante tomou banho de chuva."
+],
+"Quem tomou banho de chuva?": [
+1.0,
+"Quem tomou banho de chuva?"
+],
+"O dragão soltou fogo.": [
+0.928,
+"O dragão sultou fogo."
+],
+"O que o dragão soltou?": [
+1.0,
+"O que o dragão soltou"
+],
+"A estrela brilha no céu.": [
+1.0,
+"A estrela brilha no céu."
+],
+"O que brilha no céu?": [
+1.0,
+"O que brilha no seu."
+],
+"O trem passou na ponte.": [
+1.0,
+"O trem passou na ponte."
+],
+"Onde o trem passou?": [
+1.0,
+"onde o trem passou."
+],
+"A tartaruga leu um livro.": [
+1.0,
+"A Tartaruga leu um livro"
+],
+"O que a tartaruga leu?": [
+1.0,
+"O que a tartaruga leu?"
+],
+"O pinguim escorregou no gelo.": [
+0.924,
+"O pinguinho escorregou no gelo."
+],
+"Quem escorregou no gelo?": [
+1.0,
+"Quem escorregou no gelo?"
+],
+"A borboleta pousou na flor.": [
+1.0,
+"A borboleta pousou na flor."
+],
+"Onde a borboleta pousou?": [
+0.963,
+"onde a borboleta possuou?"
+],
+"O urso encontrou o mel.": [
+1.0,
+"O urso encontrou o meu."
+],
+"O que o urso encontrou?": [
+1.0,
+"O que o urso encontrou?"
+],
+"O barco navega no mar.": [
+1.0,
+"O barco navega no mar."
+],
+"O que navega no mar?": [
+1.0,
+"O que navega no mar?"
+],
+"O panda comeu bolo de morango.": [
+1.0,
+"O panda comeu bolo de morango."
+],
+"De que era o bolo?": [
+1.0,
+"de que era o bolo."
+],
+"A formiga carrega uma folha.": [
+1.0,
+"A formiga carrega uma folha."
+],
+"O que a formiga carrega?": [
+1.0,
+"O que a formiga carrega?"
+],
+"A rainha perdeu a coroa.": [
+1.0,
+"A Rainha perdeu a coroa."
+],
+"O que a rainha perdeu?": [
+1.0,
+"O que a Rainha perdeu?"
+],
+"O robô dança na festa.": [
+1.0,
+"O robô dança na festa."
+],
+"Quem dança na festa?": [
+1.0,
+"Quem dança na festa?"
+],
+"Cadê o gato?": [
+1.0,
+"Cadê o gato?"
+],
+"Que bolo gostoso!": [
+0.838,
+"Que bom e gostoso!"
+],
+"A lua é bonita.": [
+1.0,
+"A Lua é bonita."
+],
+"Você quer suco?": [
+0.825,
+"Você quer açúcar?"
+],
+"Viva, eu consegui!": [
+1.0,
+"Viva! Eu consegui!"
+],
+"O cachorro dormiu.": [
+1.0,
+"O cachorro dormiu."
+],
+"Quem comeu a banana?": [
+1.0,
+"Quem comeu a banana?"
+],
+"Que susto!": [
+1.0,
+"\"Que susto\"."
+],
+"A vovó fez um bolo.": [
+1.0,
+"A vovó fez um bolo."
+],
+"Vamos brincar?": [
+1.0,
+"vamos brincar."
+],
+"Que flor linda!": [
+0.9,
+"Que flor vinda!"
+],
+"O pão está na mesa.": [
+1.0,
+"O pão está na mesa."
+],
+"O sapo e o bolo": [
+1.0,
+"O sapo e o bolo."
+],
+"O sapo viu um bolo.": [
+1.0,
+"O sapo viu um bolo."
+],
+"O sapo comeu o bolo todo.": [
+1.0,
+"O sapo comeu o bolo todo."
+],
+"A vaca viu o sapo.": [
+0.95,
+"A vaca viu sapo."
+],
+"O sapo ficou com a boca suja!": [
+1.0,
+"O sapo ficou com a boca suja."
+],
+"Quem comeu o bolo?": [
+1.0,
+"Quem comeu o bolo?"
+],
+"O que o sapo viu primeiro?": [
+1.0,
+"O que o sapo viu primeiro?"
+],
+"Quem viu o sapo?": [
+1.0,
+"Quem viu o sapo?"
+],
+"A pipa do Beto": [
+1.0,
+"A pipa do Beto."
+],
+"A pipa é do Beto.": [
+1.0,
+"A pipa é do Beto."
+],
+"A pipa subiu até a lua.": [
+0.9,
+"A pipa subiu até a vô."
+],
+"A pipa caiu na lama.": [
+1.0,
+"A pipa caiu na lama."
+],
+"Beto lavou a pipa.": [
+1.0,
+"Beto lavou a pipa."
+],
+"De quem é a pipa?": [
+1.0,
+"de quem é a pipa."
+],
+"Beto": [
+1.0,
+"Beto."
+],
+"Até onde a pipa subiu?": [
+1.0,
+"Até onde a pipa subiu."
+],
+"O que o Beto fez no fim?": [
+1.0,
+"O que o Beto fez no fim?"
+],
+"lavou a pipa": [
+1.0,
+"Lavou a pipa."
+],
+"dormiu": [
+1.0,
+"dormiu."
+],
+"comeu": [
+1.0,
+"comeu."
+],
+"O gato no sofá": [
+1.0,
+"O gato no sofá."
+],
+"O gato subiu no sofá.": [
+1.0,
+"O gato subiu no sofá."
+],
+"O menino pediu: — Sai, gato!": [
+1.0,
+"O menino pediu. Sai, gato."
+],
+"O gato deu um pulo.": [
+1.0,
+"O gato deu um pulo."
+],
+"O menino deitou com o gato.": [
+1.0,
+"O menino deitou com o gato"
+],
+"Onde o gato subiu?": [
+1.0,
+"onde o gato subiu"
+],
+"Quem pediu para o gato sair?": [
+1.0,
+"quem pediu para o gato sair?"
+],
+"O que o gato deu?": [
+1.0,
+"o que o gato deu."
+],
+"um pulo": [
+0.792,
+"\"pulo\"."
+],
+"um presente": [
+1.0,
+"um presente."
+],
+"um bolo": [
+1.0,
+"um bolo."
+],
+"A foca e a bola": [
+0.943,
+"A foca é bola."
+],
+"A foca viu uma bola.": [
+1.0,
+"A foca viu uma bola."
+],
+"A bola caiu no lago.": [
+1.0,
+"A bola caiu no lago."
+],
+"A foca nadou até a bola.": [
+0.962,
+"A foca na dor até a bola."
+],
+"A foca jogou a bola até a lua!": [
+0.943,
+"A foca jogou a bola até a bua."
+],
+"Onde a bola caiu?": [
+1.0,
+"onde a bola caiu."
+],
+"no lago": [
+1.0,
+"no lago."
+],
+"na cama": [
+1.0,
+"\"na cama\"."
+],
+"na casa": [
+1.0,
+"\"na casa\"."
+],
+"Quem nadou?": [
+1.0,
+"quem nadou?"
+],
+"O macaco Tito": [
+0.792,
+"O macacucho."
+],
+"O macaco Tito pegou a banana.": [
+1.0,
+"O macaco tito pegou a banana."
+],
+"Tito deu a banana ao pato.": [
+1.0,
+"Tito deu a banana ao pato."
+],
+"O pato deu um abacate ao Tito.": [
+1.0,
+"O pato deu um abacate ao tito."
+],
+"Oba! Eu amo abacate!": [
+0.958,
+"Poba, eu amo abacate."
+],
+"O que o Tito pegou?": [
+1.0,
+"O que o tito pegou?"
+],
+"Quem ganhou a banana?": [
+0.733,
+"King em Oba Nana."
+],
+"O que o Tito ama?": [
+1.0,
+"O que o tito ama?"
+],
+"pizza": [
+1.0,
+"pizza."
+],
+"A coruja e o rato": [
+1.0,
+"A Coruja e o Rato"
+],
+"A coruja mora no galho.": [
+0.905,
+"A coruja mora no gário."
+],
+"O rato achou uma casa vazia.": [
+1.0,
+"O rato achou uma casa vazia."
+],
+"Choveu e a coruja ficou molhada.": [
+0.885,
+"Teu veu e a coruja ficou molhada"
+],
+"Entre, coruja! A casa é sua.": [
+1.0,
+"Entre, Coruja, a casa é sua."
+],
+"Onde a coruja mora?": [
+1.0,
+"Onde a Coruja mora?"
+],
+"no galho": [
+0.762,
+"no gário."
+],
+"no castelo": [
+1.0,
+"\"No castelo\"."
+],
+"Quem achou a casa?": [
+1.0,
+"Quem achou a casa?"
+],
+"O que o rato fez?": [
+1.0,
+"O que o rato fez?"
+],
+"convidou a coruja": [
+1.0,
+"convidou a Coruja."
+],
+"brigou": [
+1.0,
+"brigou."
+],
+"A galinha Filó": [
+0.9,
+"A galinha filou."
+],
+"A galinha Filó fez um ninho.": [
+0.896,
+"A galinha filó fez um minuto."
+],
+"No ninho havia seis ovos.": [
+1.0,
+"No Ninho havia seis ovos."
+],
+"Um dia, os ovos racharam.": [
+1.0,
+"Um dia, os ovos racharam."
+],
+"Piu, piu! Olha a família da Filó!": [
+1.0,
+"Pio, Pio, olha a família da Filó."
+],
+"Quem fez o ninho?": [
+0.943,
+"Quem fez o Nio?"
+],
+"O que havia no ninho?": [
+1.0,
+"O que havia no Ninho?"
+],
+"ovos": [
+1.0,
+"\"ovos\"."
+],
+"maçãs": [
+1.0,
+"maças."
+],
+"bolas": [
+1.0,
+"\"Bolas\"."
+],
+"Quem saiu dos ovos?": [
+1.0,
+"Quem saiu dos ovos?"
+],
+"pintinhos": [
+1.0,
+"\"pintinhos\"."
+],
+"sapos": [
+1.0,
+"sapos."
+],
+"peixes": [
+1.0,
+"peixes."
+],
+"O coelho e a cenoura": [
+1.0,
+"O Coelho e a Cenoura"
+],
+"O coelho achou uma cenoura.": [
+1.0,
+"O Coelho achou uma cenoura."
+],
+"Ele puxou, puxou e ela não saiu.": [
+1.0,
+"Ele puxou. Puxou e ela não saiu."
+],
+"A ovelha e o cachorro ajudaram.": [
+0.904,
+"ao velho e o cachorro ajudaram."
+],
+"A cenoura saiu! O jogo foi puxar juntos.": [
+1.0,
+"A cenoura saiu, o jogo foi puxar juntos."
+],
+"Quem ajudou o coelho?": [
+1.0,
+"quem ajudou o coelho."
+],
+"ovelha e cachorro": [
+0.807,
+"por vene cachorro"
+],
+"Como a cenoura saiu?": [
+1.0,
+"Como a cenoura saiu?"
+],
+"puxaram juntos": [
+1.0,
+"\"puxaram juntos\"."
+],
+"choveu": [
+0.792,
+"choviu."
+],
+"dormiram": [
+1.0,
+"dormiram."
+],
+"A chave da raposa": [
+1.0,
+"A Chave da Raposa"
+],
+"A raposa achou uma chave na rua.": [
+1.0,
+"A raposa achou uma chave na rua."
+],
+"A chave não abria a casa dela.": [
+0.945,
+"A chave não abrir a casa dela."
+],
+"A chave não abria o carro do galo.": [
+0.95,
+"A chave não abriu o carro do galo."
+],
+"A chave abriu uma caixa cheia de livros!": [
+1.0,
+"A chave abriu uma caixa cheia de livros."
+],
+"De quem era o carro?": [
+1.0,
+"de quem era o carro."
+],
+"do galo": [
+0.825,
+"\"dugabo\"."
+],
+"do sapo": [
+1.0,
+"do sapo."
+],
+"do rato": [
+1.0,
+"do rato."
+],
+"O que havia na caixa?": [
+1.0,
+"O que havia na caixa?"
+],
+"livros": [
+1.0,
+"\"Livros\"."
+],
+"balas": [
+1.0,
+"balas."
+],
+"O cachorro Pipoca": [
+0.953,
+"o cachorro pipoc."
+],
+"Pipoca é um cachorro guloso.": [
+0.9,
+"Pipoca é um cachorro rumoso."
+],
+"Ele roeu o sapato do papai.": [
+1.0,
+"Ele roeu o sapato do papai."
+],
+"Papai olhou e falou: — Isso não é osso!": [
+1.0,
+"Papai olhou e falou \"isso não é osso\""
+],
+"Pipoca pediu carinho e levou um osso.": [
+1.0,
+"Pipoca pediu carinho e levou o moço."
+],
+"Quem é Pipoca?": [
+0.943,
+"Quem é a pipoca?"
+],
+"um cachorro": [
+1.0,
+"um cachorro."
+],
+"um gato": [
+1.0,
+"\"um gato\"."
+],
+"uma galinha": [
+1.0,
+"uma galinha."
+],
+"O que Pipoca roeu?": [
+0.953,
+"O que o pipoca roueu?"
+],
+"O que Pipoca levou no fim?": [
+1.0,
+"O que pipoca levou no fim?"
+],
+"um osso": [
+1.0,
+"\"um osso\"."
+],
+"uma cenoura": [
+1.0,
+"uma cenoura."
+],
+"uma bola": [
+1.0,
+"uma bola."
+],
+"A Lua e a Estrela": [
+0.792,
+"A moia estrela."
+],
+"A lua olhou para o céu e viu uma estrelinha.": [
+1.0,
+"A Lua olhou para o céu e viu uma estrelinha."
+],
+"— Vamos passear? — perguntou a lua.": [
+1.0,
+"Vamos passear? Perguntou a lua."
+],
+"A estrela sorriu e brilhou mais forte.": [
+1.0,
+"A estrela sorriu e brilhou mais forte."
+],
+"As duas iluminaram a noite inteira.": [
+1.0,
+"as duas iluminaram a noite inteira."
+],
+"Quem convidou para passear?": [
+1.0,
+"Quem convidou para passear?"
+],
+"a lua": [
+0.88,
+"da Lua."
+],
+"a estrela": [
+1.0,
+"a estrela."
+],
+"o sol": [
+1.0,
+"\"o sol\"."
+],
+"O que a estrela fez?": [
+1.0,
+"O que a estrela fez?"
+],
+"brilhou": [
+1.0,
+"brilhou."
+],
+"chorou": [
+0.495,
+"tirou."
+],
+"O que elas iluminaram?": [
+1.0,
+"O que elas iluminaram?"
+],
+"a noite": [
+0.9,
+"noite."
+],
+"o mar": [
+1.0,
+"\"o mar\"."
+],
+"a casa": [
+1.0,
+"\"a casa\"."
+],
+"O leão e o trovão": [
+0.838,
+"Omeão e o trovão."
+],
+"O leão era o mais valente da floresta.": [
+1.0,
+"O leão era o mais valente da floresta."
+],
+"De repente, um trovão fez BUM!": [
+0.947,
+"De repente, um trovão fez BUN."
+],
+"O leão tremeu e correu para a toca.": [
+0.953,
+"O Neão tremeu e correu para a toca."
+],
+"O ratinho segurou a pata dele: — Eu fico com você.": [
+1.0,
+"O ratinho segurou a pata dele. Eu fico com você."
+],
+"O que assustou o leão?": [
+1.0,
+"O que assustou o leão?"
+],
+"trovão": [
+0.825,
+"turvão."
+],
+"Para onde o leão correu?": [
+1.0,
+"para onde o Leão correu."
+],
+"toca": [
+1.0,
+"toca."
+],
+"rio": [
+0.849,
+"\"trio\"."
+],
+"Quem ficou com o leão?": [
+1.0,
+"Quem ficou com o Leão?"
+],
+"ratinho": [
+1.0,
+"\"Ratinho\"."
+],
+"O trem das frutas": [
+1.0,
+"O trem das frutas."
+],
+"O trem partiu cheio de frutas.": [
+1.0,
+"O trem partiu cheio de frutas."
+],
+"Na ponte, a melancia rolou.": [
+0.891,
+"Na ponte, a menincia rolou."
+],
+"O elefante segurou a melancia com a tromba.": [
+0.961,
+"O elefante segurou a menancia com a tromba."
+],
+"Todos comeram uma fatia bem doce.": [
+1.0,
+"Todos comeram uma fatia bem doce."
+],
+"O que o trem levava?": [
+1.0,
+"O que o trem levava?"
+],
+"frutas": [
+1.0,
+"\"frutas\"."
+],
+"brinquedos": [
+1.0,
+"brinquedos."
+],
+"Qual fruta rolou?": [
+0.871,
+"Qual fruta hola?"
+],
+"Quem segurou a fruta?": [
+1.0,
+"Quem segurou a fruta?"
+],
+"A tartaruga atrasada": [
+0.849,
+"a Tarta Ruga Trêsade."
+],
+"A tartaruga saiu cedo para a festa.": [
+1.0,
+"A Tartaruga saiu cedo para a festa."
+],
+"No caminho, ajudou a formiga e o pássaro.": [
+1.0,
+"No caminho, ajudou a formiga e o pássaro."
+],
+"Quando chegou, a festa tinha acabado.": [
+1.0,
+"Quando chegou, a festa tinha acabado."
+],
+"Mas os amigos esperavam com um bolo só para ela.": [
+0.977,
+"Mas os amigos esperavam com o bolo só para ela."
+],
+"Para onde ia a tartaruga?": [
+1.0,
+"Para onde ia a Tartaruga?"
+],
+"para a festa": [
+0.938,
+"para festa."
+],
+"para a escola": [
+1.0,
+"para a escola."
+],
+"para a praia": [
+1.0,
+"Para a praia."
+],
+"Quem ela ajudou?": [
+1.0,
+"quem ela ajudou."
+],
+"a formiga e o pássaro": [
+1.0,
+"a formiga e o pássaro."
+],
+"o leão": [
+0.9,
+"\"puleão\"."
+],
+"o peixe": [
+1.0,
+"o peixe."
+],
+"O que os amigos guardaram?": [
+1.0,
+"o que os amigos guardaram."
+],
+"um balão": [
+1.0,
+"um balão."
+],
+"um livro": [
+1.0,
+"um livro."
+],
+"O dragão das bolhas": [
+0.894,
+"O Dragão das Boiras."
+],
+"O dragão Bento queria soltar fogo.": [
+1.0,
+"O dragão Bento queria soltar fogo."
+],
+"Ele soprou, mas só saíram bolhas.": [
+0.889,
+"Ele sobrou, mas só saíram boiras."
+],
+"As crianças riram e pularam para estourar todas.": [
+0.977,
+"As crianças iram e pularam para estourar todas."
+],
+"Bento descobriu que ser diferente é divertido.": [
+1.0,
+"Bento descobriu que ser diferente é divertido."
+],
+"O que saiu da boca do dragão?": [
+1.0,
+"o que saiu da boca do dragão."
+],
+"bolhas": [
+1.0,
+"bolhas."
+],
+"O que as crianças fizeram?": [
+1.0,
+"O que as crianças fizeram?"
+],
+"pularam": [
+1.0,
+"\"pularam\"."
+],
+"choraram": [
+1.0,
+"choraram."
+],
+"O que Bento descobriu?": [
+1.0,
+"O que Bento descobriu?"
+],
+"ser diferente é divertido": [
+1.0,
+"Ser diferente é divertido."
+],
+"uma chave": [
+1.0,
+"\"uma chave\"."
+],
+"um castelo": [
+1.0,
+"um castelo."
+],
+"O urso e o mel": [
+0.77,
+"Pô, se o meu..."
+],
+"O urso Bruno sentiu cheiro de mel.": [
+1.0,
+"O urso bruno sentiu cheiro de mel."
+],
+"Subiu na árvore bem devagar.": [
+1.0,
+"Subiu na árvore bem devagar."
+],
+"— Por favor, posso provar? — pediu às abelhas.": [
+1.0,
+"Por favor, posso provar pediu as abelhas."
+],
+"As abelhas gostaram da educação e deram um pote.": [
+1.0,
+"As abelhas gostaram da educação e deram um pote."
+],
+"Do que o urso sentiu cheiro?": [
+0.941,
+"do que o orço sentiu cheiro."
+],
+"Onde ele subiu?": [
+1.0,
+"onde ele subiu."
+],
+"na árvore": [
+1.0,
+"\"na árvore\"."
+],
+"na escada": [
+1.0,
+"na escada."
+],
+"na montanha": [
+1.0,
+"na montanha."
+],
+"Por que ganhou o mel?": [
+1.0,
+"Por que ganhou o meu?"
+],
+"pediu com educação": [
+1.0,
+"pediu com educação."
+],
+"correu": [
+1.0,
+"correu."
+],
+"A formiga forte": [
+1.0,
+"A formiga forte."
+],
+"A formiga encontrou uma folha enorme.": [
+0.956,
+"A formiva encontrou uma folha enorme."
+],
+"— É muito grande para você — disse o grilo.": [
+0.957,
+"\"É muito grande para você\", disse o Crilo."
+],
+"Ela chamou dez amigas para ajudar.": [
+0.929,
+"Ela chamou 10 amigas para ajudar."
+],
+"Juntas, levaram a folha até o formigueiro.": [
+0.943,
+"juntas levaram a folha até o fome deiro."
+],
+"O que a formiga encontrou?": [
+0.938,
+"O que a Formida encontrou?"
+],
+"Quem duvidou da formiga?": [
+1.0,
+"Quem duvidou da formiga?"
+],
+"grilo": [
+0.792,
+"grivo."
+],
+"Quem ajudou a formiga?": [
+1.0,
+"Quem ajudou a formiga?"
+],
+"as amigas": [
+1.0,
+"as amigas."
+],
+"o elefante": [
+1.0,
+"o elefante."
+],
+"a menina": [
+0.914,
+"menina."
+],
+"O pinguim voador": [
+0.914,
+"O pingüin voador."
+],
+"O pinguim Nino sonhava em voar.": [
+0.968,
+"O pinguimino sonhava em voar."
+],
+"Bateu as asas, mas não saiu do chão.": [
+1.0,
+"Bateu as asas, mas não saiu do chão."
+],
+"Então mergulhou no mar azul.": [
+1.0,
+"então mergulhou no mar azul."
+],
+"Embaixo da água, parecia voar entre os peixes!": [
+1.0,
+"Em baixo da água, parecia voar entre os peixes."
+],
+"Qual era o sonho de Nino?": [
+1.0,
+"Qual era o sonho de Nino?"
+],
+"voar": [
+1.0,
+"voar."
+],
+"comer": [
+1.0,
+"comer."
+],
+"tocar": [
+1.0,
+"\"tocar\"."
+],
+"Onde ele mergulhou?": [
+0.849,
+"onde ele me agulhou."
+],
+"no mar": [
+1.0,
+"no mar."
+],
+"na banheira": [
+1.0,
+"na banheira."
+],
+"na nuvem": [
+1.0,
+"na nuvem."
+],
+"Quem estava embaixo da água?": [
+1.0,
+"Quem estava embaixo da água?"
+],
+"leões": [
+1.0,
+"leões."
+],
+"galinhas": [
+1.0,
+"galinhas."
+],
+"A semente da Luma": [
+1.0,
+"a semente da luma."
+],
+"Luma plantou uma semente no jardim.": [
+0.955,
+"Numa plantou uma semente no jardim."
+],
+"Todo dia ela regava e cantava.": [
+1.0,
+"Todo dia ela regava e cantava."
+],
+"O sol brilhou, a chuva caiu e o broto cresceu.": [
+1.0,
+"O sol brilhou, a chuva caiu e o broto cresceu."
+],
+"Um girassol amarelo sorriu para ela.": [
+1.0,
+"Um girassol amarelo sorriu para ela."
+],
+"O que Luma plantou?": [
+0.838,
+"O que mama plantou?"
+],
+"semente": [
+1.0,
+"\"semente\"."
+],
+"O que ela fazia todo dia?": [
+1.0,
+"O que ela fazia todo dia?"
+],
+"regava": [
+1.0,
+"regava."
+],
+"dormia": [
+1.0,
+"\"dormia\"."
+],
+"corria": [
+1.0,
+"Corria."
+],
+"O que nasceu?": [
+1.0,
+"O que nasceu?"
+],
+"cacto": [
+1.0,
+"\"Cacto\"."
+],
+"O livro mágico": [
+0.907,
+"O livre mágico."
+],
+"Na floresta, Luma achou um livro sem letras.": [
+0.866,
+"Na floresta, não achou um vivo sem letras."
+],
+"Cada palavra que ela lia aparecia na página.": [
+0.976,
+"Cada palavra que ela lhe aparecia na página."
+],
+"Ela escreveu amigo e surgiu um coelho.": [
+1.0,
+"Ela escreveu \"Amigo e surgiu um coelho"
+],
+"Agora é a sua vez: que palavra você quer escrever?": [
+1.0,
+"Agora é a sua vez. Que palavra você quer escrever?"
+],
+"O que Luma achou?": [
+0.891,
+"O que Muma achou?"
+],
+"Quem surgiu na história?": [
+1.0,
+"Quem surgiu na história?"
+],
+"Qual palavra ela escreveu?": [
+1.0,
+"Qual palavra ela escreveu?"
+],
+"amigo": [
+1.0,
+"amigo."
+],
+"Era uma vez um gato curioso.": [
+1.0,
+"Era uma vez um gato curioso."
+],
+"Era uma vez uma rainha.": [
+1.0,
+"Era uma vez uma rainha."
+],
+"Era uma vez um robô engraçado.": [
+1.0,
+"Era uma vez um robô engraçado."
+],
+"Era uma vez um leão.": [
+0.919,
+"Era uma vez o meu."
+],
+"Era uma vez uma fada.": [
+1.0,
+"Era uma vez uma fada."
+],
+"Era uma vez um sapo.": [
+1.0,
+"Era uma vez um sapo."
+],
+"Tudo aconteceu na praia.": [
+1.0,
+"Tudo aconteceu na praia."
+],
+"Tudo aconteceu em um castelo.": [
+1.0,
+"Tudo aconteceu em um castelo."
+],
+"Tudo aconteceu na floresta.": [
+1.0,
+"Tudo aconteceu na floresta."
+],
+"Tudo aconteceu no espaço.": [
+1.0,
+"Tudo aconteceu no espaço."
+],
+"Tudo aconteceu na escola.": [
+1.0,
+"Tudo aconteceu na escola."
+],
+"Tudo aconteceu perto de um vulcão.": [
+1.0,
+"Tudo aconteceu perto de um vulcão."
+],
+"De repente, apareceu um presente.": [
+1.0,
+"de repente, apareceu um presente."
+],
+"De repente, começou a chover.": [
+1.0,
+"De repente, começou a chover."
+],
+"De repente, apareceu um mapa.": [
+1.0,
+"de repente apareceu um mapa"
+],
+"De repente, chegou um dragão.": [
+0.966,
+"de repente chegou um dagão."
+],
+"De repente, apareceu um bolo gigante.": [
+1.0,
+"de repente, apareceu um bolo gigante."
+],
+"De repente, apareceu uma chave dourada.": [
+1.0,
+"De repente, apareceu uma chave dourada."
+],
+"No fim, todos viraram amigos.": [
+1.0,
+"No fim, todos viraram amigos."
+],
+"No fim, todos fizeram uma festa.": [
+1.0,
+"No fim, todos fizeram uma festa."
+],
+"No fim, todos dormiram felizes.": [
+1.0,
+"No fim, todos dormiram felizes."
+],
+"No fim, todos deram muita risada.": [
+1.0,
+"No fim, todos deram muita risada."
+]
+}

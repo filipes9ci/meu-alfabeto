@@ -1,0 +1,14 @@
+/** Falas da Luma. Toda fala nova precisa de áudio: rode `npm run voz` (veja o README). Sem áudio, o app usa a voz do aparelho. */
+export const L = {
+  welcome: 'Olá! Eu sou a Luma, a raposinha exploradora.', welcome2: 'Toda letra guarda uma descoberta. Vamos descobrir juntas e juntos?',
+  hello: 'Que bom ver você! Vamos para a aventura de hoje?', place: 'Quer brincar um pouquinho para eu te conhecer melhor?', placeEnd: 'Adorei brincar com você! Já sei por onde começar.',
+  world: { 1: 'Bem-vinda e bem-vindo ao Reino dos Sons!', 2: 'Esta é a Ilha das Letras!', 3: 'Esta é a Fábrica das Sílabas!', 4: 'Chegamos à Cidade das Palavras!', 5: 'Esta é a Escola da Escrita!', 6: 'Esta é a Floresta das Frases!', 7: 'Este é o Vale das Histórias!', 8: 'Esta é a Jornada do Pequeno Leitor!' } as Record<number, string>,
+  locked: 'Esta porta ainda está fechada. Vamos terminar a fase anterior primeiro?',
+  yes: ['Isso mesmo!', 'Muito bem!', 'Você conseguiu!', 'Que maravilha!', 'Uau! Você descobriu!', 'Arrasou!'], retry: ['Quase! Vamos tentar de novo.', 'Olhe com calma. Você consegue!', 'Errar faz parte. Tente outra vez!'], help: 'Eu te ajudo. É esta aqui!', helpBuild: 'Eu te ajudo. Veja como fica!',
+  done: 'Missão cumprida! Você ganhou estrelas!', doneOpen: 'Uma nova porta se abriu!', doneMore: 'Foi divertido! Vamos brincar mais um pouquinho aqui?', newItem: 'Olha o que você encontrou para a sua coleção!', trophy: 'Você ganhou um troféu!',
+  learnPick: 'Que letra você quer conhecer hoje?', thisIs: 'Esta é a letra', itSounds: 'Ela faz o som', silent: 'Ela é quietinha e não faz som sozinha.', three: 'Veja três palavras que começam com ela.', repeat: 'Agora é a sua vez! Repita comigo.', yourTurn: 'Sua vez!', quizNow: 'Agora, um desafio rapidinho!', learnDone: 'Você ganhou uma nova amiga letra!',
+  traceStart: 'Comece na bolinha verde e siga a seta.', traceOff: 'Volte para o caminho, pertinho da bolinha.', traceOk: 'Que letra linda!', count: 'Toque no tambor uma vez para cada pedacinho.',
+  storyRead: 'Escolha uma história.', storyQuiz: 'Agora me conte o que aconteceu!', storyDone: 'Você leu uma história inteira! Ganhou um certificado!', makerWho: 'Quem vai estar na sua história?', makerWhere: 'Onde a história acontece?', makerWhat: 'O que acontece de repente?', makerEnd: 'E como termina?', makerDone: 'Que história incrível! Vamos ouvir?',
+  draw: 'Escreva ou desenhe o que quiser. Depois, mostre para alguém especial.', awards: 'Olhe quantas descobertas você já fez!', games: 'Qual brincadeira você quer hoje?', missionsDone: 'Você completou todas as missões de hoje!',
+  rest: 'Já exploramos bastante hoje. Que tal descansar os olhos e brincar lá fora?', bingo: 'Bingo! Você marcou todas!', joinDemo: 'Olha como os sons se juntam:', final: 'Parabéns! Você completou a Jornada do Pequeno Leitor!',
+};
